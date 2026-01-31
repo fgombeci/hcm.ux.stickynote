@@ -1,0 +1,100 @@
+{
+  "_version": "1.81.0",
+  "sap.app": {
+    "id": "hcm.ux.stickynote.hcm.ux.stickynote",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.1",
+      "toolsId": "dde7b496-35cb-4393-befe-8c2e4ca34d4a"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.144.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "hcm.ux.stickynote.hcm.ux.stickynote.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "hcm.ux.stickynote.hcm.ux.stickynote.view",
+        "async": true,
+        "viewPath": "hcm.ux.stickynote.hcm.ux.stickynote.view"
+      },
+      "routes": [
+        {
+          "name": "stickynote",
+          "pattern": "",
+          "target": [
+            "stickynote"
+          ]
+        }
+      ],
+      "targets": {
+        "stickynote": {
+          "viewName": "StickyNote",
+          "viewId": "stickynote",
+          "viewLevel": 1,
+          "title": "Sticky Note"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "hcm.ux.stickynote.hcm.ux.stickynote.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

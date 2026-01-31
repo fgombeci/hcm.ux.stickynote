@@ -1,0 +1,40 @@
+
+.stickyPanel .sapMPanelContent {
+    background-color: transparent !important;
+    padding: 0.5rem;
+    height: 100%;
+}
+.stickyTextAreaInner .sapMInputBaseContentWrapper,
+.stickyTextAreaInner .sapMInputBaseContentWrapper::before,
+.stickyTextAreaInner .sapMInputBaseContentWrapper::after {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.stickyTextAreaInner.sapMInputBaseFocused .sapMInputBaseContentWrapper {
+    background-color: rgba(0, 0, 0, 0.03) !important; 
+    outline: none !important;
+}
+
+.stickyTextAreaInner.sapMInputBaseFocused .sapMInputBaseContentWrapper::after {
+    border: none !important;
+    content: none !important; 
+}
+
+.stickyTextAreaInner textarea, 
+.stickyTextAreaInner input {
+    outline: none !important;
+    border: none !important;
+    background-color: transparent !important;
+}
+
+.stickyTextAreaInner textarea::-webkit-resizer {
+    background-color: transparent !important;
+}
+.stickyTitle {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}

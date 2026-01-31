@@ -1,0 +1,10 @@
+<mvc:View controllerName="hcm.ux.stickynote.hcm.ux.stickynote.controller.StickyNote"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m"
+    xmlns:custom="hcm.ux.stickynote.hcm.ux.stickynote.controls">
+    
+    <m:FlexBox id="centerContainer" width="100%" height="100%" justifyContent="Center" alignItems="Center">
+        <custom:StickyNote id="stickyNote" title="{stickyNoteModel>/title}" text="{stickyNoteModel>/content}" backgroundColor="" width="420px" height="300px"/>
+    </m:FlexBox>
+</mvc:View>
+
